@@ -24,7 +24,7 @@ Community panels are defined in `GNBG_CONTENT.extras`. Organizer profiles are de
 
 ## Assets
 
-The four transparent landscape illustrations were generated for this hub. They are illustrative art, not plots of measured benchmark surfaces. The ACE mark was adapted from the organizer-supplied logo with a transparent background. Rohit Salgotra's photo was supplied by the organizer. Kalyanmoy Deb's and Amir H. Gandomi's photographs and the EcXplain logo were obtained from the official EcXplain website repository. Original generated assets are preserved separately from the deployed site.
+The four transparent landscape illustrations were generated for this hub. They are illustrative art, not plots of measured benchmark surfaces.
 
 Landscape assets: `assets/landscape-2024.png` through `assets/landscape-2027.png`.
 
