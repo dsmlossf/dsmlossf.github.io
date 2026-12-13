@@ -38,15 +38,7 @@ Personal website: https://rohitsalgotra.github.io/
 
 Competition enquiries: nicresearchgroup@gmail.com
 
-## GNBG identity
 
-The new GNBG logo combines a mint contour-landscape G with an amber optimization path. `assets/gnbg-mark.png` is used in the header, footer and favicon; `assets/gnbg-logo.png` includes the generated full wordmark. Both have transparent backgrounds.
-
-## Compact layout and colours
-
-The shared footer places GNBG at left, ACE in the centre and competition contact information at right on desktop. Future additions are a tile within the Beyond the Benchmark community collection; there is no separate future-editions or enquiry section. The palette adapts EcXplain navy (#101b2d and #15243a), lime (#d5f56c) and coral (#ff765d) to the dark tile layout.
-
-## PHYBORA project tile
 
 PHYBORA appears under Beyond the Benchmark with an overview, its website (https://phybora.github.io/), source repository (https://github.com/rohitsalgotra/PHYBORA) and preprint (https://arxiv.org/abs/2612.08162). The transparent logo at `assets/phybora-logo.png` combines a folded landscape letter P with an amber point in its valley. The mark appears in both the tile and overview. It is an illustrative brand asset, not a measured energy plot.
 
