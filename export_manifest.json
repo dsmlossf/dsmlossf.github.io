@@ -1,0 +1,26 @@
+{
+  "title": "GNBG Competitions",
+  "export_date": "2026-12-13",
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "README.md": "46e737d60a8fc6fd371bc75db237cb94ea63ce208d1001aa014640a69c65a5b7",
+    "SOURCE_NOTES.md": "9e83c0f96832986e7155a52988e48ada5b81abcc8076b55d9ac7600b73cc911d",
+    "app.js": "55987aae8947f8e6a4c9c70eb2d11034d1f4b64eaa9b5fa72d005879107d3119",
+    "assets/ace-transparent.png": "a63eb1df271a6ed3294588eccde0ebca59a334188363574066ad283ebe4789b0",
+    "assets/amir-gandomi.webp": "b89db4c8893c974a96b702c354b1012f9b1015d463a01a12a14e2c64fdd3e6b4",
+    "assets/ecxplain-logo.png": "32e02b066223aa8b8d6f952928eed431e1d35e1deb3cb7ce41977d05c09c3d14",
+    "assets/favicon.svg": "fe3469f1adc35c583472a7637e830f2f4f260ec930b00cb2bbf52c323b18c6de",
+    "assets/gnbg-logo.png": "50019613a97ec4843d96c09b2b02b5af9a2660f791639b8360f2178c2798638e",
+    "assets/gnbg-mark.png": "3385f8816834c7caf1ff625036c96e1da1fbac938131ead93f766c52bf1e2ad6",
+    "assets/kalyanmoy-deb.jpg": "da999e26988b8e38abb96ad6756309d4abe4fcaed10852959ef7347aaf1fba9d",
+    "assets/landscape-2024.png": "22a5694db58dcfa51251c0f77cf342d85b0a40acbea4e536e6f3e2bd0f03c657",
+    "assets/landscape-2025.png": "656d15e10f0b6704ea1201a599cc3a8c8625d8cd9441db44b65743f0e1f1a1f6",
+    "assets/landscape-2026.png": "db4d2075738b449671c8bf89bccdee70418621871644ed250233baa2dc4fb8ff",
+    "assets/landscape-2027.png": "fec0be28964121de5e43a417e4c70060fe8953739b6b4550406081512ed34ecd",
+    "assets/phybora-logo.png": "47297741631e106d25701a9ed155eda4029589f6991c20a2e644684736a31c96",
+    "assets/rohit.jpg": "77470b9150cf8c4ce61bfd58fc3d171e195ec19a7868050c20b9c7f5dafcb395",
+    "content.js": "0542fa1c74d339520f3dc6c114aea31432c81d6061eeff1b3aa0ef1d283be45c",
+    "index.html": "26b38e094ad1a4b6a6026c4e1e2e9e7503d25d6d6a5c7dcfdb331e99ff17b1fb",
+    "styles.css": "086c997ef5453ff86c286797c8f6f9f69d6477110b23e3ea2c470955ce686a29"
+  }
+}
