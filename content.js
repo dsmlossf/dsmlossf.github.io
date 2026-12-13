@@ -337,7 +337,7 @@ window.GNBG_CONTENT = {
       "name": "Kalyanmoy Deb",
       "title": "GNBG competition organizer",
       "tag": "Organizer",
-      "affiliation": "Michigan State University, USA",
+      "affiliation": "University of Alabama, USA",
       "scope": "2024–2027",
       "color": "#8aafff",
       "portrait": true,
