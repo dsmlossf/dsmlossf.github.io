@@ -304,7 +304,7 @@ window.GNBG_CONTENT = {
       "id": "rohit",
       "name": "Rohit Salgotra",
       "title": "GNBG competition organizer",
-      "tag": "Organizer",
+      "tag": "Primary Organizer",
       "color": "#8ce2c4",
       "image": "assets/rohit.jpg",
       "portrait": true,
@@ -346,7 +346,7 @@ window.GNBG_CONTENT = {
       "facts": [
         [
           "Affiliation",
-          "Michigan State University, USA"
+          "UNiversity of Alabama, USA"
         ],
         [
           "GNBG editions",
@@ -356,7 +356,7 @@ window.GNBG_CONTENT = {
       "links": [
         {
           "label": "Visit Kalyanmoy’s website",
-          "url": "https://www.egr.msu.edu/~kdeb/"
+          "url": "https://coin-lab.org/"
         }
       ]
     },
